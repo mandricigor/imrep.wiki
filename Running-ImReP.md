@@ -1,3 +1,6 @@
+
+##ImReP help message
+
 In order to see ImReP help message, invoke
 
     $ python imrep.py -h
@@ -6,7 +9,6 @@ from the command line.
 
 You should see the following on your screen:
 
-> 
 usage: python2 imrep.py [-h] [-o OVERLAPLEN] [--noOverlapStep]
                         [-t CASTTHRESHOLD] [-c CHAINS]
                         reads_fastq output_clones
@@ -27,4 +29,10 @@ Optional Inputs:
   -c CHAINS, --chains CHAINS
                         chains: comma separated values from
                         IGH,IGK,IGL,TRA,TRB,TRD,TRG
-> 
+
+
+##Necessary parameters
+
+
+##Optional parameters
+
