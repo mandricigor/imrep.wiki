@@ -6,5 +6,6 @@ In this tutorial we provide instructions on how to install and run the tool, as 
 * [[Installation instructions|installation-instructions]]
 * [[Running ImReP|running-imrep]]
 * [[Examples|examples]]
+* [[ImReP output|imrep-output]]
 
 Please do not hesitate to contact us (imandric1@student.gsu.edu, smangul@ucla.edu) if you have any comments, suggestions, or clarification requests regarding the tutorial or if you would like to contribute to this resource.
