@@ -8,5 +8,7 @@ ImReP is written in ([Python 2.7](https://www.python.org/)) programming language
 * [SuffixTree](http://www.daimi.au.dk/%7Emailund/suffix_tree.html)
 
 In order to check that ImReP is installed properly, run 
+    
     $ python imrep.py -h
+
 from your command line. You should see the help message.
