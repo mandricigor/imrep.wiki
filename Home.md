@@ -5,6 +5,7 @@ ImReP is a tool written in Python programming language (version 2.7) which is de
 In this tutorial we provide instructions on how to install and run the tool, as well how to interpret and use its output. 
 * [[Installation instructions|installation-instructions]]
 * [[Running ImReP|running-imrep]]
+* [[ImReP input|imrep-input]]
 * [[Examples|examples]]
 * [[ImReP output|imrep-output]]
 
