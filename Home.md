@@ -1,4 +1,4 @@
-Welcome to ImReP tutorial!
+**# ImReP tutorial**
 
 usage: python2 imrep.py [-h] [-o OVERLAPLEN] [--noOverlapStep]
                         [-t CASTTHRESHOLD] [-c CHAINS]
