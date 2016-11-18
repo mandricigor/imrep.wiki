@@ -1,22 +1,7 @@
 #ImReP tutorial
 
-usage: python2 imrep.py [-h] [-o OVERLAPLEN] [--noOverlapStep]
-                        [-t CASTTHRESHOLD] [-c CHAINS]
-                        reads_fastq output_clones
+ImReP is a tool written in Python programming language (version 2.7) which is designed to assemble CDR3 region sequences from RNA- or TCR-(BCR-)-Seq reads (either single- or paired-end) and provide immune repertoire as a set of clonotypes with their counts. 
 
-optional arguments:
-  -h, --help            show this help message and exit
+In this tutorial we provide instructions on how to install and run the tool, as well how to interpret and use its output. Please do not hesitate to contact us (imandric1@student.gsu.edu, smangul@ucla.edu) if you have any comments, suggestions, or clarification requests regarding the tutorial or if you would like to contribute to this resource.
 
-Necessary Inputs:
-  reads_fastq           unmapped reads in .fastq format
-  output_clones         output files with CDR3 clonotypes
 
-Optional Inputs:
-  -o OVERLAPLEN, --overlapLen OVERLAPLEN
-                        overlap length between v and j
-  --noOverlapStep       whether to execute overlap step with suffix trees
-  -t CASTTHRESHOLD, --castThreshold CASTTHRESHOLD
-                        threshold for CAST clustering algorithm
-  -c CHAINS, --chains CHAINS
-                        chains: comma separated values from
-                        IGH,IGK,IGL,TRA,TRB,TRD,TRG
