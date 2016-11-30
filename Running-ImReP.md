@@ -24,3 +24,5 @@ from the command line.
 * -t CASTTHRESHOLD - a custom parameter which controls the stringency of CDR3 clustering. Current version of ImReP uses [CAST](http://online.liebertpub.com/doi/abs/10.1089/106652799318274) clustering algorithm for building clonotypes. The default value is 0.2
 
 * -c CHAINS, --chains CHAINS - comma separated value of chains to search for. The default value is IGH,IGK,IGL,TRA,TRB,TRD,TRG.
+
+* -extendedOutput - if this option is set, ImReP will produce two additional files: full_cdr3.txt and partial_cdr3.txt containing detailed information for each read (V(D)J recombination and CDR3 it comes from)
