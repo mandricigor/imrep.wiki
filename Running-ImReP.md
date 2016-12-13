@@ -11,7 +11,7 @@ from the command line.
 
 ##Necessary parameters
 
-* reads_fastq - file with RNA-Seq or TCR-(BCR-)-Seq reads in .fastq format. If the reads are paired, then you must ensure that they are stored in one file.
+* reads_fastq - file with RNA-Seq or TCR-(BCR-)-Seq reads in .fastq or .fasta format. If the reads are paired, then you must ensure that they are stored in one file.
 
 * output_clones - output file.
 
