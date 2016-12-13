@@ -8,3 +8,6 @@ In case if the user is targeted at assembling CDR3 regions from IGH chain, it sh
 
     $ python imrep.py -c IGH reads.fastq clonotypes.txt
 
+Running ImReP for mouse:
+
+    $ python imrep.py -c IGH -s mouse reads.fastq clonotypes.txt
