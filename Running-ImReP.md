@@ -17,6 +17,8 @@ from the command line.
 
 ##Optional parameters
 
+* -s SPECIES, --species SPECIES - species (human or mouse, default human).
+
 * -o OVERLAPLEN, --overlapLen OVERLAPLEN - the minimal length to consider between reads overlapping with a V gene and reads overlapping with a J gene. Default value is 10 amino acids. 
 
 * --noOverlapStep - a binary flag used in case if the user does not want to run the second stage of the ImReP assembly.
