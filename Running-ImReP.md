@@ -23,7 +23,8 @@ from the command line.
 
 * --noOverlapStep - a binary flag used in case if the user does not want to run the second stage of the ImReP assembly.
 
-* -t CASTTHRESHOLD - a custom parameter which controls the stringency of CDR3 clustering. Current version of ImReP uses [CAST](http://online.liebertpub.com/doi/abs/10.1089/106652799318274) clustering algorithm for building clonotypes. The default value is 0.2
+* -t CASTTHRESHOLD - the -t option has been added to control the stringency of CDR3
+clustering. The value can be from 0.0 to 1.0. Note that thresholds near 1.0 are more liberal and result in more CDR3 to be reported. The default value is 0.2
 
 * -c CHAINS, --chains CHAINS - comma separated value of chains to search for. The default value is IGH,IGK,IGL,TRA,TRB,TRD,TRG.
 
