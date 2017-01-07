@@ -11,11 +11,13 @@ from the command line.
 
 ##Necessary parameters
 
-* reads_fastq - file with RNA-Seq or TCR-(BCR-)-Seq reads in .fastq or .fasta format. If the reads are paired, then you must ensure that they are stored in one file.
+* reads_file - file with RNA-Seq or TCR-(BCR-)-Seq reads in .fastq or .fasta format. If the reads are paired, then you must ensure that they are stored in one file.
 
 * output_clones - output file.
 
 ##Optional parameters
+
+* --fastq, a binary flag used to indicate that the input file with unmapped reads is in fastq format
 
 * -s SPECIES, --species SPECIES - species (human or mouse, default human).
 
