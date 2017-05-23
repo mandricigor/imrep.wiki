@@ -1,5 +1,5 @@
 
-##ImReP help message
+## ImReP help message
 
 In order to see ImReP help message, invoke
 
