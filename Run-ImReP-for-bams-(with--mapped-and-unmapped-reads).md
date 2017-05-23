@@ -15,7 +15,7 @@ In case reads are mapped to hg38 build, use -r option as follows:
 ./imrep4bam.sh -r hg38 test.bam
 ```
 
-In case names are chromosomes in bam file are chr1, chr2, ..., use -chr option as follows 👍 
+In case names are chromosomes in bam file are chr1, chr2, ..., use -chr option as follows:
 
 ```
 ./imrep4bam.sh -r hg38 -chr chr test.bam
