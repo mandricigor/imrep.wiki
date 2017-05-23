@@ -11,6 +11,6 @@ In this tutorial we provide instructions on how to install and run the tool, as 
 * [[Examples|examples]]
 * [[ImReP output|imrep-output]]
 * [[Example of running ImReP|Example-of-running-ImReP]]
-* [[Run ImReP for bams (with mapped and unmapped reads)|Run-ImReP-for-bams-(with--mapped-and-unmapped-reads)]]
+* [[Run ImReP for bams (with mapped and unmapped reads) **(NEW)**|Run-ImReP-for-bams-(with--mapped-and-unmapped-reads)]]
 
 Please do not hesitate to contact us (imandric1@student.gsu.edu, smangul@ucla.edu) if you have any comments, suggestions, or clarification requests regarding the tutorial or if you would like to contribute to this resource.
