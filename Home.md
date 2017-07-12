@@ -30,15 +30,10 @@ Use the sidebar on the right to navigate ImReP tutorial.
 # What is ImReP
 ImReP is a computational tool to assemble CDR3 sequences from RNA-Seq reads and provide immune repertoire as a set of clonotypes with the corresponding counts. 
 
-We assume you have a basic knowledge of sequence analysis and of Unix-based operating systems (although you should be able to run the pipeline on MacOS, some commands may require modification). If you have limited knowledge of UNIX, we encourage you to follow the [Unix Tutorial](https://github.com/smangul1/rop/wiki/UNIX-Tutorial). 
+# Preprint
 
-In this tutorial we provide instructions on how to install and run the tool, as well how to interpret and use its output. 
-* [[Installation instructions|installation-instructions]]
-* [[Running ImReP|running-imrep]]
-* [[ImReP input|imrep-input]]
-* [[Examples|examples]]
-* [[ImReP output|imrep-output]]
-* [[Example of running ImReP|Example-of-running-ImReP]]
-* [[Run ImReP for bams (with mapped and unmapped reads) **(NEW)**|Run-ImReP-for-bams-(with--mapped-and-unmapped-reads)]]
+Mangul, Serghei, et al. "Profiling adaptive immune repertoires across multiple human tissues by RNA Sequencing." bioRxiv (2016): 089235.
 
-Please do not hesitate to contact us (imandric1@student.gsu.edu, smangul@ucla.edu) if you have any comments, suggestions, or clarification requests regarding the tutorial or if you would like to contribute to this resource.
+# Presentations
+
+Slides from my talk at PSB 2017 workshop on Open Data for Discovery Science are available [here](https://sergheimangul.files.wordpress.com/2017/01/psb2017_public1.pdf)
