@@ -33,7 +33,7 @@ ImReP is a method to quantify individual immune response based on a recombinatio
 
 # Preprint
 
-Mangul, Serghei, et al. "Profiling adaptive immune repertoires across multiple human tissues by RNA Sequencing." bioRxiv (2016): 089235.
+Mangul, Serghei, et al. ["Profiling adaptive immune repertoires across multiple human tissues by RNA Sequencing"](http://www.biorxiv.org/content/early/2017/03/25/089235) bioRxiv (2016): 089235. 
 
 # Presentations
 
