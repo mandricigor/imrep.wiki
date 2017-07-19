@@ -28,7 +28,7 @@ Find ImReP analysis in _toyExample_ directory. Learn more [here](https://github.
 
 # ImReP Tutorial
 
-Use the sidebar on the right to navigate ImReP tutorial. Get started with a toy example of 200 reads distributed with ImRep package.
+Use the sidebar on the right to navigate ImReP tutorial. Get started with a toy example of 200 reads distributed with ImRep package `example/toyExample.bam`
 
 
 # What is ImReP
