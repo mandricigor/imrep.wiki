@@ -1,6 +1,5 @@
-Information about previous releases is available here
+Information about previous releases is available [here](https://github.com/mandricigor/imrep/blob/master/NOTES)
 
-(https://github.com/mandricigor/imrep/blob/master/NOTES)(https://github.com/mandricigor/imrep/blob/master/NOTES)
 
 The previous release are stored at https://sourceforge.net/projects/imrep/.
 
