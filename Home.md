@@ -16,10 +16,10 @@ cd imrep
 Run ImReP analysis by a single command for the BAM file with mapped and unmapped reads (preferred). BAM file needs to be indexed (.bai file)
 
 ```
-./imrep-bam.sh reads.bam
+./imrep-bam.sh example/toyExample.bam
 ```
 
-Find ImReP analysis in `reads` directory. Learn more about ImReP output  [here](https://github.com/smangul1/rop/wiki/ROP-output-details) 
+Find ImReP analysis in _toyExample_ directory. Learn more [here](https://github.com/mandricigor/imrep/wiki/Quick-Start) 
 
 
 # ImReP Tutorial
