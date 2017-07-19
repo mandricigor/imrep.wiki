@@ -50,11 +50,23 @@ Results are in toyExample
 DONE!
 ```
 
-Results are in _toyExample_ directory. Directory contains 2 files
+Results are in _toyExample_ directory. This directory contains 2 files:
 
 - toyExample.cdr3 - assembled CDR3 sequences and corresponding VDJ recombinations
 - toyExample_unmapped_plus_immune.fastq - Reads prepared for ImReP analysis, composed of mapped reads from BCR/TCR loci and unmapped reads 
 
 
+We expect you to get the following CDR3 sequences saved in _toyExample.cdr3 _
 
+```
+CDR3_AA_Seq	Chain_type	Read_count	V_chains	D_chains	J_chains
+CAREGVVEYSSSSLALVCYYFDYW	IGH	4	IGHV3/OR16,IGHV1/OR15,IGHV3/OR1IGHD6	IGHJ4
+CARDLVDIVATITVVLAEYFQHW	IGH	4	IGHV3/OR16,IGHV1/OR15,IGHV3/OR15	IGHD5	IGHJ4,IGHJ1
+CARDTHVHGYSSGYRGYWYFDLW	IGH	17	IGHV3/OR16,IGHV1/OR15,IGHV3/OR15	IGHD6	IGHJ4,IGHJ2
+CARLGTTGTTSGVSYFDYW	IGH	13	IGHV3/OR16,IGHV1/OR15,IGHV3/OR15	IGHD1	IGHJ4
+CTRHVDTAMVTTYYYYYYYMDVW	IGH	18	IGHV3/OR16,IGHV1/OR15,IGHV3/OR15	IGHD5	IGHJ6,IGHJ4
+CARGPTGITGTTNYYYYYGMDVW	IGH	21	IGHV3/OR16,IGHV1/OR15,IGHV3/OR15	IGHD1,IGHD1/OR15	IGHJ6
+CARADVLAFLERLLYRFSTYYFDYW	IGH	2	IGHV3/OR16,IGHV1/OR15,IGHV3/OR1NA	IGHJ4
+CVRGVVIGITGTTGRGEDYFDYW	IGH	13	IGHV3/OR16,IGHV1/OR15,IGHV3/OR15	IGHD1,IGHD1/OR15	IGHJ4,IGHJ3
+```
 
