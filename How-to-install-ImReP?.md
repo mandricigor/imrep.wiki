@@ -25,7 +25,7 @@ In order to check that ImReP is installed properly, run from your command line.
     
     $ python imrep.py -h
 
-You should see this help message. Please note that most probably you will need `imrep-bam.sh`, a wrapper to run ImReP for bam file with mapped and unmapped reads. 
+You should see this help message. Please note that most probably you will need `imrep-bam.sh`, a wrapper to run ImReP for bam file with mapped and unmapped reads. `imrep.py` works only for FASTQ file. 
 
 
 ```
