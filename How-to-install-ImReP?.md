@@ -1,5 +1,6 @@
-ImReP is written in ([Python 2.7](https://www.python.org/)) programming language. In order to use ImReP, first, download it
+ImReP is written in ([Python 2.7](https://www.python.org/)) programming language. 
 
+Download ImReP using
 ```
 git clone https://github.com/mandricigor/imrep.git
 ```
