@@ -1,21 +1,8 @@
-In the folder called _example_ you can find a toy examples
+In the folder called _example_ you can find a toy example with mapped human RNA-Seq. To run ImReP use the following command
 
-
-
-
- fasta file. It contains a simulated Illumina paired-end reads dataset. To run ImReP use the following command:
-
-    $ python imrep.py example/simulated.IGH.fa.gz output.txt
+    $ ./imrep-bam.sh example/toyExample.bam 
 
 On the screen the following informative message must appear:
-
-    Starting ImReP-0.1
-    2455 partial-V CDR3 found
-    2748 partial-J CDR3 found
-    28 full CDR3 found
-    Done. Bye-bye
-
-
 
 ```
 imrep-bam.sh toy_example.bam
@@ -61,3 +48,14 @@ Done. Bye-bye
 Results are in toy_example
 DONE!
 ```
+
+The _toy_example_ directory will contain 2 files
+
+```
+cd toyExample
+ls
+
+
+``` 
+
+
