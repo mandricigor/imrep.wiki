@@ -1,7 +1,9 @@
 
 Run ImReP analysis by a single command 
 
-$ ./imrep-bam.sh example/toyExample.bam 
+```
+./imrep-bam.sh example/toyExample.bam 
+```
 
 Toy example with mapped and unmapped reads (.BAM) is provided in _example_ directory. 
 
