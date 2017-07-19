@@ -9,7 +9,7 @@ Given the bam file with mapped and unmapped reads, you can run ROP-ImReP using t
 ```
 
 
-You can use any existing RNA-Seq aligner. For, example, to map RNA-Seq reads and save mapped and unmapped reads into a single BAM file, use this STAR command with `--outSamUnmapped` option. 
+You can use any existing RNA-Seq aligner. For, example, to map RNA-Seq reads and save mapped and unmapped reads into a single BAM file, use STAR with `--outSamUnmapped Within` option. 
 
 
 
