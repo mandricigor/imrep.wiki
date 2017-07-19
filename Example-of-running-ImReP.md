@@ -51,7 +51,7 @@ DONE!
 Results are in _toyExample_ directory. Directory contains 2 files
 
 - toyExample.cdr3 - assembled CDR3 sequences and corresponding VDJ recombinations
-- toyExample_unmapped_plus_immune.fastq - candidate reads. Mapped reads from BCR/TCR loci and unmapped reads
+- toyExample_unmapped_plus_immune.fastq - Reads prepared for ImReP analysis, composed of mapped reads from BCR/TCR loci and unmapped reads 
 
 
 
