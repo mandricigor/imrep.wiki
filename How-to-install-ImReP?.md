@@ -21,11 +21,11 @@ It will install the following dependencies:
 * [NetworkX](https://networkx.github.io/)
 * [SuffixTree](http://www.daimi.au.dk/%7Emailund/suffix_tree.html)
 
-In order to check that ImReP is installed properly, run 
+In order to check that ImReP is installed properly, run from your command line.
     
     $ python imrep.py -h
 
-from your command line. You should see this help message
+You should see this help message. Please note that most probably you will need `imrep-bam.sh`, a wrapper to run ImReP for bam file with mapped and unmapped reads. 
 
 
 ```
