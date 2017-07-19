@@ -39,6 +39,11 @@ Mangul, Serghei, et al. ["Profiling adaptive immune repertoires across multiple 
 
 Slides from my talk at PSB 2017 workshop on Open Data for Discovery Science are available [here](https://sergheimangul.files.wordpress.com/2017/01/psb2017_public1.pdf)
 
+## The Atlas of Immune Repertoires (TheAIR)
+
+Using ImReP we have created the Atlas of Immunoglobilin Repertoires (TheAIR). The AIR is a collection of CDR3 from Immunoglobulin (Ig) receptor repetoires. CDR3s are assembled from 8,555 human RNA-seq samples across 544 individuals from 53 tissues from the Genotype-Tissue Expression (GTEx v6) project using ImReP.The AIR has one of the largest collection of CDR3 sequences (n=3.6 million) and tissue types (n=53). TheAIR is freely available at : https://smangul1.github.io/TheAIR/
+
+
 # Contact 
 
 This software was developed by [Igor Mandric](https://github.com/mandricigor) and [Serghei Mangul](https://sergheimangul.wordpress.com/). Please do not hesitate to contact us (mandric.igor@gmail.com, smangul@ucla.edu) if you have any comments, suggestions, or clarification requests regarding the tutorial or if you would like to contribute to this resource.
