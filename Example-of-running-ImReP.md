@@ -56,7 +56,7 @@ Results are in _toyExample_ directory. This directory contains 2 files:
 - toyExample_unmapped_plus_immune.fastq - Reads prepared for ImReP analysis, composed of mapped reads from BCR/TCR loci and unmapped reads 
 
 
-We expect you to get the following CDR3 sequences saved in _toyExample.cdr3 _
+We expect you to get the following CDR3 sequences saved in _toyExample.cdr3_
 
 ```
 CDR3_AA_Seq	Chain_type	Read_count	V_chains	D_chains	J_chains
