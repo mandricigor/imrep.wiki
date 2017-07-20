@@ -6,4 +6,4 @@ For example, one can select the genome release the reads were mapped to using `-
 ./imrep-bam.sh -r hg38 example/toyExample.bam
 ```
 
-In case the chromosome names are in UCSC format (i.e. are composed of string chr and the chromsosome number). For example, chr1. IN this case, you need to use `-chr chr` option 
+In case the chromosome names are in UCSC format (i.e. are composed of string chr and the chromosome number). For example, chr1. IN this case, you need to use `-chr chr` option 
