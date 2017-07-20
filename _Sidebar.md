@@ -5,6 +5,7 @@
 * [Prepare unmapped reads](https://github.com/mandricigor/imrep/wiki/Prepare-unmapped-reads)
 * [ImReP Input](https://github.com/mandricigor/imrep/wiki/ImReP-input) 
 * [ImReP Output](https://github.com/mandricigor/imrep/wiki/ImReP-output)
+* [Additional options](https://github.com/mandricigor/imrep/wiki/Additional-options)
 * [Clonality](https://github.com/mandricigor/imrep/wiki/Clonality)
 * [Previous releases](https://github.com/mandricigor/imrep/wiki/Previous-releases)
 
