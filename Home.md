@@ -41,7 +41,8 @@ Mangul, Serghei, et al. ["Profiling adaptive immune repertoires across multiple 
 
 # Presentations
 
-Slides from my talk at PSB 2017 workshop on Open Data for Discovery Science are available [here](https://sergheimangul.files.wordpress.com/2017/01/psb2017_public1.pdf)
+Slides from my talk at ISMB 2017 (HiTSeq 2017) are available [here] (https://sergheimangul.files.wordpress.com/2017/07/hitseq_2017_public.pdf)
+
 
 ## The Atlas of Immune Repertoires (TheAIR)
 
