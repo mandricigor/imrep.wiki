@@ -41,7 +41,7 @@ Mangul, Serghei, et al. ["Profiling adaptive immune repertoires across multiple 
 
 # Presentations
 
-Slides from my talk at ISMB 2017 (HiTSeq 2017) are available [here] (https://sergheimangul.files.wordpress.com/2017/07/hitseq_2017_public.pdf)
+Slides from my talk at ISMB 2017 (HiTSeq 2017) are available [here](https://sergheimangul.files.wordpress.com/2017/07/hitseq_2017_public.pdf)
 
 
 ## The Atlas of Immune Repertoires (TheAIR)
