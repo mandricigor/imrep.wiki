@@ -10,7 +10,7 @@
 )
 * [Clonality](https://github.com/mandricigor/imrep/wiki/Clonality)
 * [Previous releases](https://github.com/mandricigor/imrep/wiki/Previous-releases)
-
+* [Retired features](https://github.com/mandricigor/imrep/wiki/Retired-features)
 
 
 
