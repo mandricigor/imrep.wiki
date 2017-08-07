@@ -40,7 +40,9 @@ usage: python2 imrep.py [-h] [--fastq] [--bam] [--chrFormat2] [--hg38]
 python2 imrep.py: error: too few arguments
 ```
 
-or $ python imrep.py -h
+or 
+
+     $ python imrep.py -h
 ```
 usage: python2 imrep.py [-h] [--fastq] [--bam] [--chrFormat2] [--hg38]
                         [-a ALLREADS] [--digGold] [-s SPECIES] [-o OVERLAPLEN]
