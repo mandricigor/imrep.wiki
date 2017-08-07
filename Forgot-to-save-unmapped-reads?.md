@@ -1,4 +1,4 @@
-In case you forgot to save unmapped reads, use `--digGold` and `-a` options
+Forgot to save unmapped reads, we got you covered. Use `--digGold` and `-a` options
 
 For example:
 
