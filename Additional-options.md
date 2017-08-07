@@ -1,9 +1,7 @@
-ImReP offers additional options. The basic ones are available via `imrep-bam.sh`. Other are available in imrep.py. We are working to integrate all option in `imrep-bam.sh`. 
-
-For example, one can select the genome release the reads were mapped to using `-r` option
+ImReP offers additional options. For example, one can select the genome release the reads were mapped to using `-hg38` option. By default, we assume reads were mapped onto hg19 release
 
 ```
-./imrep-bam.sh -r hg38 example/toyExample.bam
+python imrep.py --hg38 --bam example/toyExample.bam example/toyExample.cdr3
 ```
 
-In case the chromosome names are in UCSC format (i.e. are composed of string chr and the chromosome number). For example, chr1. IN this case, you need to use `-chr chr` option 
+In case the chromosome names are in UCSC format (i.e. are composed of string chr and the chromosome number). For example, chr1. In this case, you need to use _--chrFormat2_ option 
