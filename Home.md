@@ -17,13 +17,13 @@ cd imrep
 ./install.sh 
 ```
 
-Run ImReP analysis by a single command for the BAM file with mapped and unmapped reads (preferred). BAM file needs to be indexed (.bai file)
+Run ImReP analysis by a single command for the BAM file with mapped and unmapped reads (preferred). BAM file needs to be indexed (.bai file). Forgot to save unmapped reads, we got you covered. Learn more here
 
 ```
 python imrep.py --bam example/toyExample.bam example/toyExample.cdr3
 ```
 
-Find ImReP analysis in `toyExample` directory. Learn more [here](https://github.com/mandricigor/imrep/wiki/Quick-Start) 
+Find ImReP analysis in _toyExample_ directory. Learn more [here](https://github.com/mandricigor/imrep/wiki/Quick-Start) 
 
 
 # ImReP Tutorial
