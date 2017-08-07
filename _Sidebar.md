@@ -6,6 +6,8 @@
 * [ImReP Input](https://github.com/mandricigor/imrep/wiki/ImReP-input) 
 * [ImReP Output](https://github.com/mandricigor/imrep/wiki/ImReP-output)
 * [Additional options](https://github.com/mandricigor/imrep/wiki/Additional-options)
+* [Forgot to save unmapped reads?](https://github.com/mandricigor/imrep/wiki/Forgot-to-save-unmapped-reads%3F
+)
 * [Clonality](https://github.com/mandricigor/imrep/wiki/Clonality)
 * [Previous releases](https://github.com/mandricigor/imrep/wiki/Previous-releases)
 
