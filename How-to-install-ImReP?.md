@@ -23,7 +23,7 @@ It will install the following dependencies:
 
 In order to check that ImReP is installed properly, run from your command line.
     
-    $ python imrep.py -h
+    $ python imrep.py
 
 
 
@@ -39,6 +39,8 @@ usage: python2 imrep.py [-h] [--fastq] [--bam] [--chrFormat2] [--hg38]
                         reads_file output_clones
 python2 imrep.py: error: too few arguments
 ```
+
+or python imrep.py -h
 ```
 usage: python2 imrep.py [-h] [--fastq] [--bam] [--chrFormat2] [--hg38]
                         [-a ALLREADS] [--digGold] [-s SPECIES] [-o OVERLAPLEN]
