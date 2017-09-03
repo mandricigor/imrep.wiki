@@ -40,3 +40,10 @@ IGK_cdr3_clonality2.txt  TCRA_cdr3_clonality2.txt  TCRG_cdr3_clonality2.txt
 IGL_cdr3_clonality2.txt  TCRB_cdr3_clonality2.txt
 ```
 
+The following commands can be used to estimate clonality across multiple samples
+
+```
+ls *cdr3 | awk -F ".cdr3" '{print $1}'>samples.txt
+while read line; do python ~/code/imrep/clonality.py ${line}.cdr3 ${line};done<samples.txt 
+
+```
