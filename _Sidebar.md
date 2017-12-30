@@ -9,6 +9,7 @@
 * [Forgot to save unmapped reads?](https://github.com/mandricigor/imrep/wiki/Forgot-to-save-unmapped-reads%3F
 )
 * [Clonality](https://github.com/mandricigor/imrep/wiki/Clonality)
+* [How to compare immune repetoires](https://github.com/mandricigor/imrep/wiki/Compare-repertoires)
 * [Previous releases](https://github.com/mandricigor/imrep/wiki/Previous-releases)
 * [Retired features](https://github.com/mandricigor/imrep/wiki/Retired-features)
 
